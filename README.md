@@ -1,26 +1,34 @@
-# Mohammed Mafiz Mohsin Portfolio
+# Mohammed Mohsin Portfolio
 
-Professional portfolio website for **Mohammed Mafiz Mohsin**, built with **Next.js**, **TypeScript**, **Tailwind CSS**, and **Apollo GraphQL**. The site can load content from Hygraph, and it also includes a CV-based structured fallback data layer so the portfolio still renders accurately without CMS credentials.
+Professional portfolio website for **Mohammed Mohsin** (Mohammed Mafiz Mohsin), founder of **Mohsin Momentum**, built with **Next.js**, **TypeScript**, **Tailwind CSS**, and **Apollo GraphQL**. The site can load content from Hygraph, and it also includes a CV-based structured fallback data layer so the portfolio still renders accurately without CMS credentials.
 
 ## Profile
 
 | Field | Details |
 | --- | --- |
-| Name | Mohammed Mafiz Mohsin |
-| Role | Software & Technical Executive |
-| Location | Narayanganj, Dhaka, Bangladesh |
-| Email | mohammedmohsin0725@gmail.com |
+| Name | Mohammed Mohsin (Mohammed Mafiz Mohsin) |
+| Role | Founder, Mohsin Momentum; Web Developer & SEO Specialist |
+| Location | Bangladesh · Remote worldwide |
+| Email | mohsinmomentum@gmail.com |
 | Phone | +8801540118127 |
 | LinkedIn | https://www.linkedin.com/in/mohammed-mohsin404/ |
 | GitHub | https://github.com/MohammedMohsin404 |
 | Portfolio | https://mohammed-mohsin.vercel.app |
+| Agency | https://mohsin-momentum.vercel.app |
 | CV | `public/files/Mohammed_Mafiz_Mohsin.pdf` |
 
 ## Professional Summary
 
-Results-driven and adaptable professional with experience in technology, digital systems, and technical operations. Skilled in problem-solving, application development, database management, API integration, and modern digital tools. Quick learner with strong communication, teamwork, and analytical skills. Seeking opportunities in IT, technical support, business operations, and technology-related roles.
+Mohammed Mohsin is the founder of Mohsin Momentum, a website design and local SEO service for local service businesses. Based in Bangladesh and working remotely worldwide, he builds fast, mobile-first websites and improves Google, Maps and AI-search visibility with technical SEO, AEO and GEO. His work focuses on clear trust signals, tap-to-call and WhatsApp enquiry paths that help businesses get more calls and bookings.
 
 ## Experience
+
+**Founder**  
+**Mohsin Momentum** | Dec 2026 - Present
+
+- Help local service businesses get more calls and bookings with fast websites and local SEO.
+- Build WhatsApp-first enquiry paths and free website audit offers.
+- Improve Google, Maps and AI-search visibility with technical SEO, AEO and GEO.
 
 **Software & Technical Executive**  
 **Shahida Obayed Group (SOG)** | March 2025 - Present
