@@ -119,6 +119,10 @@ export default function Seo() {
       />
       <meta name="author" content="Mohammed Mohsin" />
       <meta
+        name="google-site-verification"
+        content="EjBBXrd8YGMgkkb_t1eE-yiFpzvGuXN2rfo0YvVsWJQ"
+      />
+      <meta
         name="robots"
         content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
       />
