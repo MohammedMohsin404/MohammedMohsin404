@@ -34,9 +34,9 @@ export const personalInfo: PersonalInfo = {
     "Founder, Mohsin Momentum | Web Developer & SEO Specialist",
   roles: [
     "Founder, Mohsin Momentum",
-    "Web Developer & SEO Specialist",
-    "Website Design & Local SEO",
-    "Technical SEO & AI Search Visibility",
+    "Web Developer and SEO Specialist",
+    "Website Design and Local SEO",
+    "Technical SEO and AI Search Visibility",
   ],
   email: "mohsinmomentum@gmail.com",
   phone: "+880 1540-118127",
