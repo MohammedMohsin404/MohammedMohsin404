@@ -1,6 +1,7 @@
 import type { NextPage } from "next"
-import Head from "next/head"
+import Link from "next/link"
 import Background from "../components/Background"
+import Seo from "../components/Seo"
 import LoaderPage from "../components/LoaderPage"
 import Menus from "../components/Menus"
 import ProfileCard from "../components/ProfileCard"
@@ -56,11 +57,7 @@ const Home: NextPage<Props> = ({ profileData }) => {
 
   return (
     <main className="relative flex items-center justify-center min-h-screen home">
-      <Head>
-        <title>{personalInfo.fullName}</title>
-        <meta name="description" content={personalInfo.headline} />
-        <link rel="icon" href="/favicon.ico" />
-      </Head>
+      <Seo />
 
       {loaderPage && <LoaderPage />}
 
@@ -127,6 +124,21 @@ const Home: NextPage<Props> = ({ profileData }) => {
           </div>
         </div>
       </section>
+      <footer className="sr-only">
+        <h2>Mohammed Mohsin, founder of Mohsin Momentum</h2>
+        <p>
+          Mohammed Mohsin is a web developer and SEO specialist based in
+          Bangladesh and working remotely worldwide. He helps local service
+          businesses get more calls and bookings with fast websites, local SEO,
+          technical SEO and AI-search visibility.
+        </p>
+        <nav aria-label="Mohammed Mohsin profiles">
+          <Link href="/mohammed-mohsin"><a>About Mohammed Mohsin</a></Link>
+          <a href="https://mohsin-momentum.vercel.app">Mohsin Momentum</a>
+          <a href="https://www.linkedin.com/in/mohammed-mohsin404/">LinkedIn</a>
+          <a href="https://github.com/MohammedMohsin404">GitHub</a>
+        </nav>
+      </footer>
       <Toaster />
     </main>
   )

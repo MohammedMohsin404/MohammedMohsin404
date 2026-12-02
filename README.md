@@ -1,19 +1,20 @@
-# Mohammed Mafiz Mohsin Portfolio
+# Mohammed Mohsin Portfolio
 
-Professional portfolio website for **Mohammed Mafiz Mohsin**, built with **Next.js**, **TypeScript**, **Tailwind CSS**, and **Apollo GraphQL**. The site can load content from Hygraph, and it also includes a CV-based structured fallback data layer so the portfolio still renders accurately without CMS credentials.
+Professional portfolio website for **Mohammed Mohsin** (Mohammed Mafiz Mohsin), founder of **Mohsin Momentum**, built with **Next.js**, **TypeScript**, **Tailwind CSS**, and **Apollo GraphQL**. The site can load content from Hygraph, and it also includes a CV-based structured fallback data layer so the portfolio still renders accurately without CMS credentials.
 
 ## Profile
 
 | Field | Details |
 | --- | --- |
-| Name | Mohammed Mafiz Mohsin |
-| Role | Software & Technical Executive |
-| Location | Narayanganj, Dhaka, Bangladesh |
-| Email | mohammedmohsin0725@gmail.com |
+| Name | Mohammed Mohsin (Mohammed Mafiz Mohsin) |
+| Role | Founder, Mohsin Momentum; Web Developer & SEO Specialist |
+| Location | Bangladesh · Remote worldwide |
+| Email | mohsinmomentum@gmail.com |
 | Phone | +8801540118127 |
 | LinkedIn | https://www.linkedin.com/in/mohammed-mohsin404/ |
 | GitHub | https://github.com/MohammedMohsin404 |
 | Portfolio | https://mohammed-mohsin.vercel.app |
+| Agency | https://mohsin-momentum.vercel.app |
 | CV | `public/files/Mohammed_Mafiz_Mohsin.pdf` |
 
 ## Professional Summary

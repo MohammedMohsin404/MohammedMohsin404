@@ -1,0 +1,12 @@
+{
+  "name": "Mohammed Mohsin",
+  "short_name": "Mohammed Mohsin",
+  "description": "Founder of Mohsin Momentum. Web developer and SEO specialist based in Bangladesh, working remotely worldwide.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0e3d2e",
+  "theme_color": "#0e3d2e",
+  "icons": [
+    { "src": "/favicon.ico", "sizes": "any", "type": "image/x-icon" }
+  ]
+}
