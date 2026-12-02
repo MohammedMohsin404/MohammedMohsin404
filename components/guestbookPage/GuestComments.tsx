@@ -1,6 +1,7 @@
 import { useQuery } from "@apollo/client"
 import InfiniteScroll from "react-infinite-scroll-component"
 import guestBookOperations from "../../graphqlOperations/guestBook"
+import { hasGraphqlConfig } from "../../apollo-client"
 import { guestBooksConnection } from "../../types"
 import Loader from "../Loader"
 import { motion } from "framer-motion"
@@ -33,11 +34,17 @@ export default function GuestComments() {
     guestBookOperations.Queries.getComments,
     {
       variables: { first: 10 },
+      skip: !hasGraphqlConfig,
     }
   )
 
-  if (error)
-    return <pre className="text-xl text-gray-500">{JSON.stringify(error)}</pre>
+  if (!hasGraphqlConfig || error)
+    return (
+      <p className="mt-12 text-2xl tracking-wider text-gray-400">
+        Guest book comments are temporarily unavailable. Please use the contact
+        section to get in touch.
+      </p>
+    )
 
   if (data === undefined)
     return (

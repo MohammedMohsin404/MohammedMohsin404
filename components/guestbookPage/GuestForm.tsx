@@ -4,6 +4,7 @@ import { SubmitHandler, useForm } from "react-hook-form"
 import { toast } from "react-hot-toast"
 import { AiOutlineSwapRight } from "react-icons/ai"
 import guestBookOperations from "../../graphqlOperations/guestBook"
+import { hasGraphqlConfig } from "../../apollo-client"
 
 interface Inputs {
   name: string
@@ -70,6 +71,11 @@ export default function GuestForm() {
   )
 
   const onSubmit: SubmitHandler<Inputs> = async (data) => {
+    if (!hasGraphqlConfig) {
+      toast.error("Guest book is temporarily unavailable")
+      return
+    }
+
     createComment({ variables: data })
   }
 
