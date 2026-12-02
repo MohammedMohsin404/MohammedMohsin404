@@ -29,27 +29,27 @@ import {
 } from "./types"
 
 export const personalInfo: PersonalInfo = {
-  fullName: "Mohammed Mohsin",
+  fullName: "Mohammed Mafiz Mohsin",
   headline:
-    "Founder, Mohsin Momentum | Web Developer & SEO Specialist",
+    "Senior Web Developer & SEO Specialist | WordPress, Performance & Digital Infrastructure",
   roles: [
-    "Founder, Mohsin Momentum",
-    "Web Developer & SEO Specialist",
-    "Website Design & Local SEO",
-    "Technical SEO & AI Search Visibility",
+    "Senior Web Developer",
+    "Technical SEO & Web Performance Specialist",
+    "WordPress & WooCommerce Expert",
+    "Digital Infrastructure & Cloudflare CDN",
   ],
-  email: "mohsinmomentum@gmail.com",
-  phone: "+880 1540-118127",
-  address: "Bangladesh · Remote worldwide",
-  residence: "Bangladesh",
-  availability: "Remote · Worldwide",
+  email: "mohammed.mafiz@gmail.com",
+  phone: "+66 95 161 5070",
+  address: "Bangkok, Thailand",
+  residence: "Thailand",
+  availability: "Full-time, remote & freelance",
   githubUrl: "https://github.com/MohammedMohsin404",
   linkedInUrl: "https://www.linkedin.com/in/mohammed-mohsin404/",
   portfolioUrl: "https://mohammed-mohsin.vercel.app",
-  cvUrl: "/files/Mohammed_Mafiz_Mohsin.pdf",
+  cvUrl: "/files/Mohammed_Mafiz_Mohsin_Bangkok_Hospital_Web_SEO_CV_2026.pdf",
   avatarUrl: "https://avatars.githubusercontent.com/u/212501288?v=4",
   summary:
-    "Mohammed Mohsin is the founder of Mohsin Momentum, a website design and local SEO service for local service businesses. Based in Bangladesh and working remotely worldwide, he builds fast, mobile-first websites and helps businesses become easier to find on Google, Google Maps and AI search. His work combines web development, technical SEO, local SEO, performance optimization and clear WhatsApp contact paths that turn searches into calls and bookings.",
+    "Senior web developer and SEO specialist with 9+ years of experience delivering high-performance WordPress websites, managing web infrastructure, and driving organic growth for healthcare and enterprise clients. Currently supporting Bangkok Hospital's international website and partner sites across web development, technical SEO, Core Web Vitals optimization, Cloudflare CDN management, security hardening, and campaign delivery. Experienced in coordinating with global stakeholders across Asia, Middle East, Europe, and North America.",
 }
 
 export const menus: MenuData[] = [
@@ -107,31 +107,31 @@ export const socialMedia: SocialMedia[] = [
 export const services: ServiceData[] = [
   {
     id: 1,
-    title: "Website Design & Development",
+    title: "WordPress Development",
     Icon: SiWordpress,
     description:
-      "Fast, mobile-first websites for local service businesses, built around trust, tap-to-call, WhatsApp contact and clear booking paths.",
+      "High-performance WordPress websites with Elementor, WPBakery, and WooCommerce. Responsive design, custom themes, conversion-focused landing pages, and healthcare/enterprise solutions.",
   },
   {
     id: 2,
-    title: "Local SEO",
+    title: "Technical SEO",
     Icon: SiGoogleanalytics,
     description:
-      "Google Business Profile, Google Maps and near-me search visibility that helps nearby customers find and contact local businesses.",
+      "End-to-end technical SEO including metadata optimization, schema markup, XML sitemaps, redirects, Google Search Console, GA4 setup, and keyword-driven content strategy.",
   },
   {
     id: 3,
-    title: "Technical SEO & Performance",
+    title: "Web Performance & CDN",
     Icon: SiCloudflare,
     description:
-      "Metadata, schema markup, sitemaps, indexing, Core Web Vitals, image optimization and technical fixes that support search visibility.",
+      "Core Web Vitals optimization, Cloudflare CDN configuration, caching strategies, image optimization, script tuning, and server-side performance improvements.",
   },
   {
     id: 4,
-    title: "AEO & GEO / AI Search",
+    title: "Web Infrastructure & Security",
     Icon: SiShopify,
     description:
-      "Clear entity facts, structured data, answer-focused content and consistent profiles that help AI assistants understand and cite a business.",
+      "Complete hosting management with cPanel/WHM, DNS configuration, SSL certificates, security hardening, malware monitoring, automated backups, and uptime optimization.",
   },
 ]
 
@@ -163,187 +163,215 @@ export const quoteData: TestimonialData = {
   quote:
     "Exceptional digital platforms combine robust infrastructure, lightning-fast performance, high search visibility, and seamless user experiences to drive measurable business growth.",
   userName: personalInfo.fullName,
-  userProfession: "Founder, Mohsin Momentum",
+  userProfession: "Senior Web Developer & Technical SEO Specialist",
   userImage: { url: personalInfo.avatarUrl },
 }
 
 export const resumeData: ExperienceData[] = [
   {
-    id: "exp-mohsin-momentum",
-    badge: "Dec 2026 - Present",
+    id: "exp-bangkok-hospital",
+    badge: "July 2022 - Present",
     desc:
-      "Founded Mohsin Momentum to help local service businesses get more calls and bookings with fast websites, local SEO, technical SEO and AI-search visibility. Every project starts with a free website audit and a clear, private fixed quote.",
+      "Lead web development, technical SEO, and digital infrastructure for Bangkok Hospital's international website and partner sites. Manage WordPress/Elementor development, Core Web Vitals optimization, Cloudflare CDN configuration, cPanel/WHM hosting, DNS/SSL management, security hardening, and performance monitoring. Coordinate web support and campaign delivery for international stakeholders across Asia, Middle East, Europe, North America, and Australia.",
     experience: true,
-    subTitle: "Founder",
-    title: "Mohsin Momentum",
+    subTitle: "Senior Web Developer & SEO Specialist",
+    title: "Bangkok Hospital",
     logo: { url: "/images/lin.png" },
   },
   {
-    id: "exp-sog",
-    badge: "March 2025 - Present",
+    id: "exp-freelance",
+    badge: "2017 - 2022",
     desc:
-      "Develop and maintain responsive web applications and corporate websites, support APIs and databases, improve application performance, and collaborate with technical and marketing teams using GitHub and Jira.",
+      "Delivered 50+ WordPress, WooCommerce, Shopify, LMS, and corporate websites for healthcare, education, real estate, recruitment, and technology clients globally. Provided end-to-end solutions including hosting setup, technical SEO, Google/Meta advertising, performance optimization, and ongoing maintenance. Served clients across Asia, Middle East, Europe, and North America.",
     experience: true,
-    subTitle: "Software & Technical Executive",
-    title: "Shahida Obayed Group (SOG)",
+    subTitle: "Web Developer & Digital Marketing Specialist",
+    title: "Freelance / Remote Consultant",
     logo: { url: "/images/freelancer.png" },
   },
   {
     id: "edu-bsc",
-    badge: "Graduated 2025",
-    desc: "Bachelor of Science in Computer Science and Engineering.",
+    badge: "2016 - 2020",
+    desc: "Bachelor of Science in Computer Science with focus on software development and web technologies.",
     experience: false,
-    subTitle: "BSc in CSE",
-    title: "Northern University Bangladesh",
+    subTitle: "BSc in Computer Science",
+    title: "Daffodil International University",
     logo: { url: "/images/freelancer.png" },
   },
   {
-    id: "edu-diploma",
-    badge: "Graduated 2021",
-    desc: "Diploma in Engineering, Computer Technology.",
+    id: "edu-hsc",
+    badge: "2011 - 2013",
+    desc: "Higher Secondary Certificate in Science.",
     experience: false,
-    subTitle: "Diploma in Engineering",
-    title: "Munshiganj Polytechnic Institute",
+    subTitle: "Higher Secondary Education (Science)",
+    title: "Uttara High School & College",
     logo: { url: "/images/envato.png" },
   },
 ]
 
 export const skillsData: SkillData[] = [
   {
-    id: "skills-mohammed-mohsin",
+    id: "skills-cv",
     knowledge: [
-      "Website Design & Development",
-      "Local SEO & Google Business Profile",
-      "Technical SEO & Schema Markup",
-      "AEO, GEO & AI Search Visibility",
-      "Google Search Console & GA4",
-      "Next.js, React.js & TypeScript",
-      "WordPress & WooCommerce",
-      "Core Web Vitals & Performance",
-      "Git, GitHub & Vercel Deployment",
+      "WordPress & Elementor Development",
+      "Technical SEO & Core Web Vitals",
+      "Google Search Console & GA4 Analytics",
+      "Cloudflare CDN & Performance Optimization",
+      "cPanel/WHM Hosting Management",
+      "DNS Configuration & SSL Management",
+      "Security & Malware Monitoring",
+      "Git & GitHub Workflow",
+      "WooCommerce & Shopify E-commerce",
     ],
     backEnd: [
-      { id: "be-node", field: "Node.js & Express.js" },
-      { id: "be-api", field: "REST API Integration" },
-      { id: "be-db", field: "MongoDB & MySQL" },
-      { id: "be-hosting", field: "Domain, Hosting & SSL" },
-      { id: "be-seo", field: "Sitemaps, Robots & Indexing" },
-      { id: "be-analytics", field: "Search Console & GA4" },
+      { id: "be-cpanel", field: "cPanel & WHM" },
+      { id: "be-dns", field: "DNS, Domains & Email" },
+      { id: "be-ssl", field: "SSL Certificates & Security" },
+      { id: "be-cloudflare", field: "Cloudflare CDN" },
+      { id: "be-security", field: "Backups & Malware Monitoring" },
+      { id: "be-server", field: "Server Configuration" },
     ],
     frontEnd: [
-      { id: "fe-next", field: "Next.js" },
-      { id: "fe-react", field: "React.js" },
-      { id: "fe-ts", field: "TypeScript & JavaScript" },
-      { id: "fe-tailwind", field: "Tailwind CSS" },
       { id: "fe-wordpress", field: "WordPress" },
-      { id: "fe-responsive", field: "Responsive Web Design" },
+      { id: "fe-elementor", field: "Elementor & WPBakery" },
+      { id: "fe-woo", field: "WooCommerce" },
+      { id: "fe-shopify", field: "Shopify" },
+      { id: "fe-bootstrap", field: "CSS, JavaScript & Responsive" },
+      { id: "fe-uiux", field: "UI/UX & Conversion Design" },
     ],
     languages: [
       { id: "pro-bangla", field: "Bangla (Native)" },
       { id: "pro-english", field: "English (Professional)" },
+      { id: "pro-hindi", field: "Hindi/Urdu (Conversational)" },
+      { id: "pro-arabic", field: "Arabic (Basic)" },
+      { id: "pro-thai", field: "Thai (Basic)" },
     ],
   },
 ]
 
 export const certificationsData: CertificationData[] = [
   {
-    id: "cert-jira",
-    title: "Jira Fundamentals",
-    issuer: "Atlassian",
+    id: "cert-next-react",
+    title: "Next.js & React.js - Advanced Web Development",
+    issuer: "Professional Training",
   },
   {
-    id: "cert-web-development",
-    title: "Complete Web Development Course",
-    issuer: "Programming Hero",
+    id: "cert-digital-marketing",
+    title: "Digital Marketing Specialist - SEO, Google Ads, Social Media",
+    issuer: "Professional Certification",
   },
   {
-    id: "cert-graphic-design",
-    title: "Graphic Design Course",
-    issuer: "NYDASA",
+    id: "cert-wordpress",
+    title: "WordPress Development & Freelancing Business",
+    issuer: "Professional Certification",
   },
 ]
 
 export const fallbackWorkTabs = [
   { tab: "All" },
-  { tab: "Websites" },
+  { tab: "Healthcare" },
+  { tab: "WordPress" },
   { tab: "SEO" },
-  { tab: "Next.js" },
-  { tab: "React" },
+  { tab: "Performance" },
+  { tab: "E-commerce" },
 ]
 
 export const fallbackSingleWorks: SingleWorkData[] = [
   {
-    id: "work-mohsin-momentum",
-    title: "Mohsin Momentum Website",
+    id: "work-bangkok-hospital",
+    title: "Bangkok Hospital International Website",
     description:
-      "Official website for Mohsin Momentum, Mohammed Mohsin's website design and local SEO service for local service businesses.",
-    workUrl: "https://mohsin-momentum.vercel.app",
-    githubUrl: "",
-    clientName: "Mohsin Momentum",
-    ownerName: personalInfo.fullName,
-    techStack: ["Website Design", "Local SEO", "Technical SEO", "Schema Markup", "AI Search"],
-    userActions: [
-      "Built a WhatsApp-first conversion path for local service businesses",
-      "Added dedicated website design, local SEO, audit and clinic pages",
-      "Implemented canonical metadata, schema, sitemap, robots and llms.txt",
-      "Verified the site in Google Search Console and submitted the sitemap",
-    ],
-    images: [{ url: "/images/pic4.png" }],
-    date: new Date("2026-12-02"),
-  },
-  {
-    id: "work-holy-dwelling-audit",
-    title: "Holy Dwelling Limited Website Audit",
-    description:
-      "A detailed website, Google and Facebook audit with a phased 90-day improvement plan for a real-estate business.",
+      "Senior-level web development and SEO support for Bangkok Hospital's international website and partner sites. Delivering high-performance healthcare platforms with strict uptime, security, and compliance requirements.",
     workUrl: "",
     githubUrl: "",
-    clientName: "Holy Dwelling Limited",
+    clientName: "Bangkok Hospital (Thailand)",
     ownerName: personalInfo.fullName,
-    techStack: ["Website Audit", "Local SEO", "Google Visibility", "Conversion Review"],
+    techStack: ["WordPress", "Elementor", "WPBakery", "Cloudflare", "Technical SEO", "Core Web Vitals"],
     userActions: [
-      "Reviewed website, Google and Facebook visibility from live evidence",
-      "Identified enquiry-path, WhatsApp and project-page gaps",
-      "Built a phased 90-day website and local SEO improvement plan",
+      "Developed and maintained international healthcare website with 24/7 uptime",
+      "Optimized Core Web Vitals for improved user experience and SEO rankings",
+      "Implemented technical SEO: schema markup, XML sitemaps, 301 redirects",
+      "Managed Cloudflare CDN, caching strategies, and performance monitoring",
+      "Configured cPanel/WHM, DNS, SSL certificates, and security hardening",
+      "Created campaign landing pages for international patient outreach",
     ],
-    images: [{ url: "/images/g-9.jpg" }],
-    date: new Date("2026-12-02"),
+    images: [
+      {
+        url: "/images/pic4.png",
+      },
+    ],
+    date: new Date("2022-07-01"),
   },
   {
-    id: "work-freelancers-dashboard",
-    title: "Freelancers Dashboard",
+    id: "work-healthcare-websites",
+    title: "Siam Smile Clinic & Hatyai International Dental Center",
     description:
-      "Responsive dashboard application for freelancers to manage projects and workflows efficiently.",
+      "Comprehensive WordPress websites for healthcare clients featuring multilingual support, technical SEO, patient conversion optimization, and performance-first architecture.",
     workUrl: "",
-    githubUrl: "https://github.com/MohammedMohsin404/Freelancers-Dashboard",
-    clientName: "Personal Project",
+    githubUrl: "",
+    clientName: "Healthcare Clients (Thailand)",
     ownerName: personalInfo.fullName,
-    techStack: ["Next.js", "TypeScript", "Tailwind CSS"],
+    techStack: ["WordPress", "Elementor", "Cloudflare", "Multilingual WPML", "SEO"],
     userActions: [
-      "Built reusable dashboard UI components",
-      "Created organized navigation and project workflow features",
-      "Designed a responsive interface for desktop and mobile",
+      "Designed multilingual healthcare website structure for Thai and English audiences",
+      "Optimized for Google indexing with technical SEO and structured data",
+      "Implemented caching, CDN, and image optimization for 90+ PageSpeed scores",
+      "Configured SSL, automated backups, and security monitoring",
+      "Delivered responsive designs for patient-focused booking flows",
     ],
-    images: [{ url: "/images/avocado.jpg" }],
-    date: new Date("2025-01-01"),
+    images: [
+      {
+        url: "/images/p-2.jpg",
+      },
+    ],
+    date: new Date("2020-01-01"),
   },
   {
-    id: "work-ai-resume-analyzer",
-    title: "AI Resume Analyzer",
+    id: "work-ecommerce-platforms",
+    title: "WooCommerce & Shopify E-commerce Solutions",
     description:
-      "AI-based web application that analyzes resumes and provides smart improvement suggestions.",
+      "End-to-end e-commerce development for healthcare, education, and retail clients including payment integration, inventory management, and conversion-optimized checkout.",
     workUrl: "",
-    githubUrl: "https://github.com/MohammedMohsin404/AI-Resume-Analyzer",
-    clientName: "Personal Project",
+    githubUrl: "",
+    clientName: "E-commerce Clients (Global)",
     ownerName: personalInfo.fullName,
-    techStack: ["React.js", "TypeScript", "Tailwind CSS"],
+    techStack: ["WooCommerce", "Shopify", "Stripe", "PayPal", "MySQL"],
     userActions: [
-      "Built resume upload and analysis workflows",
-      "Created automated improvement feedback",
-      "Designed a responsive, user-friendly interface",
+      "Built WooCommerce stores with product catalog, payment, shipping, and tax",
+      "Developed Shopify stores with custom themes and app integrations",
+      "Integrated Stripe, PayPal, and payment gateway configurations",
+      "Implemented inventory management and order tracking systems",
+      "Created customer account portals and order history features",
     ],
-    images: [{ url: "/images/g-7.jpg" }],
-    date: new Date("2025-01-01"),
+    images: [
+      {
+        url: "/images/avocado.jpg",
+      },
+    ],
+    date: new Date("2019-01-01"),
+  },
+  {
+    id: "work-learning-platforms",
+    title: "LMS & SaaS Learning Platforms",
+    description:
+      "Custom Learning Management Systems and SaaS platforms with course management, student tracking, and certification systems for education clients.",
+    workUrl: "",
+    githubUrl: "",
+    clientName: "Education Clients (Asia, Middle East)",
+    ownerName: personalInfo.fullName,
+    techStack: ["WordPress", "LMS Plugins", "PHP", "MySQL"],
+    userActions: [
+      "Developed custom LMS with course creation, registration, and student areas",
+      "Implemented certification and quiz systems for completed courses",
+      "Built user role management and dashboard reporting",
+      "Configured email notifications and enrollment workflows",
+      "Delivered responsive design for mobile and desktop learning",
+    ],
+    images: [
+      {
+        url: "/images/pic4.png",
+      },
+    ],
+    date: new Date("2018-01-01"),
   },
 ]
 
@@ -351,32 +379,36 @@ export const fallbackWorksConnection: WorksConnectionData = {
   edges: [
     {
       node: {
-        id: "work-mohsin-momentum",
-        title: "Mohsin Momentum Website",
+        id: "work-bangkok-hospital",
+        title: "Bangkok Hospital International Website",
         images: fallbackSingleWorks[0].images,
         workTabs: [
           { tab: "All" },
-          { tab: "Websites" },
+          { tab: "Healthcare" },
+          { tab: "WordPress" },
           { tab: "SEO" },
+          { tab: "Performance" },
         ],
       },
     },
     {
       node: {
-        id: "work-holy-dwelling-audit",
-        title: "Holy Dwelling Limited Website Audit",
+        id: "work-healthcare-websites",
+        title: "Siam Smile Clinic & Hatyai International Dental Center",
         images: fallbackSingleWorks[1].images,
         workTabs: [
           { tab: "All" },
-          { tab: "Websites" },
+          { tab: "Healthcare" },
+          { tab: "WordPress" },
           { tab: "SEO" },
+          { tab: "Performance" },
         ],
       },
     },
     {
       node: {
-        id: "work-freelancers-dashboard",
-        title: "Freelancers Dashboard",
+        id: "work-ecommerce-platforms",
+        title: "WooCommerce & Shopify E-commerce Solutions",
         images: fallbackSingleWorks[2].images,
         workTabs: [
           { tab: "All" },
@@ -388,12 +420,13 @@ export const fallbackWorksConnection: WorksConnectionData = {
     },
     {
       node: {
-        id: "work-ai-resume-analyzer",
-        title: "AI Resume Analyzer",
+        id: "work-learning-platforms",
+        title: "LMS & SaaS Learning Platforms",
         images: fallbackSingleWorks[3].images,
         workTabs: [
           { tab: "All" },
-          { tab: "React" },
+          { tab: "WordPress" },
+          { tab: "Performance" },
         ],
       },
     },
@@ -406,17 +439,16 @@ export const fallbackWorksConnection: WorksConnectionData = {
 
 export const statisticsData: StatisticsData[] = [
   {
-    title: "founder",
-    info: "Mohsin Momentum",
-    externalLink: "https://mohsin-momentum.vercel.app",
+    title: "years experience",
+    info: "9+",
   },
   {
-    title: "based in",
-    info: "Bangladesh",
+    title: "current role",
+    info: "Senior Web Developer",
   },
   {
-    title: "working",
-    info: "Remote worldwide",
+    title: "portfolio",
+    info: "Global remote",
     externalLink: personalInfo.portfolioUrl,
   },
 ]

@@ -75,36 +75,6 @@ const structuredData = {
       founder: { "@id": `${siteUrl}/#person` },
       sameAs: ["https://www.linkedin.com/company/mohsinmomentum"],
     },
-    {
-      "@type": "FAQPage",
-      "@id": `${siteUrl}/#faq`,
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Who is Mohammed Mohsin?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Mohammed Mohsin is the founder of Mohsin Momentum, a website design and local SEO service for local service businesses. He is based in Bangladesh and works remotely worldwide.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "What does Mohammed Mohsin do?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "He builds fast, mobile-first websites and provides local SEO, technical SEO and AI-search visibility work that helps local service businesses get more calls and bookings.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "How can I contact Mohammed Mohsin?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Contact Mohammed Mohsin on WhatsApp at +880 1540-118127 or by email at mohsinmomentum@gmail.com.",
-          },
-        },
-      ],
-    },
   ],
 }
 
@@ -126,10 +96,8 @@ export default function Seo() {
         name="robots"
         content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
       />
-      <meta name="theme-color" content="#0e3d2e" />
       <link rel="canonical" href={`${siteUrl}/`} />
       <link rel="icon" href="/favicon.ico" />
-      <link rel="manifest" href="/site.webmanifest" />
       <meta property="og:type" content="profile" />
       <meta property="og:site_name" content="Mohammed Mohsin" />
       <meta property="og:title" content={title} />
