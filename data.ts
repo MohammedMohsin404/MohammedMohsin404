@@ -172,7 +172,7 @@ export const resumeData: ExperienceData[] = [
     id: "exp-mohsin-momentum",
     badge: "Dec 2026 - Present",
     desc:
-      "Founder of Mohsin Momentum, helping local service businesses get more calls and bookings with fast websites, local SEO, technical SEO, AEO and GEO. Build WhatsApp-first enquiry paths, Google Business Profile and Maps visibility, structured data, answer-focused content and free website audits with clear priority fixes.",
+      "Founder of Mohsin Momentum, helping local service businesses get more calls and bookings with fast websites, local SEO, technical SEO, AEO and GEO. For Holy Dwelling Limited, delivered an audit and 90-day plan, then implemented a live WhatsApp and site-visit enquiry path, SEO/AEO/GEO improvements, three keyword hub pages, Search Console and Google Business Profile cleanup, and Facebook job-circular publishing.",
     experience: true,
     subTitle: "Founder, Mohsin Momentum",
     title: "Mohsin Momentum",
@@ -182,7 +182,7 @@ export const resumeData: ExperienceData[] = [
     id: "exp-sog",
     badge: "March 2025 - Present",
     desc:
-      "Software & Technical Executive at Shahida Obayed Group, supporting responsive web applications, internal systems, APIs, databases and technical operations. Work with frontend and backend functionality, performance improvements, GitHub and Jira collaboration, system maintenance and digital workflow support.",
+      "Software & Technical Executive at Shahida Obayed Group, supporting responsive web applications, internal systems, APIs, databases and technical operations. Also support Holy Dwelling Limited digital work across its website enquiry path, SEO/AEO/GEO, Google profiles and Facebook Page, alongside frontend/backend functionality, performance improvements, GitHub and Jira collaboration, and system maintenance.",
     experience: true,
     subTitle: "Software & Technical Executive",
     title: "Shahida Obayed Group (SOG)",
@@ -303,27 +303,27 @@ export const fallbackSingleWorks: SingleWorkData[] = [
   },
   {
     id: "work-holy-dwelling-audit",
-    title: "Holy Dwelling Limited Website Audit",
+    title: "Holy Dwelling Limited — Website, SEO & Enquiry Path",
     description:
-      "Evidence-based website, Google and Facebook audit for a real-estate business, with a prioritized plan for WhatsApp enquiries, local SEO and project-page visibility.",
+      "Real-estate proof project: audit and 90-day plan followed by live WhatsApp/site-visit enquiries, SEO/AEO/GEO implementation, three keyword hub pages, Search Console and Google Business Profile cleanup, and Facebook publishing support.",
     workUrl: "https://sog-bd.com/hdl/",
     githubUrl: "",
     clientName: "Holy Dwelling Limited",
     ownerName: personalInfo.fullName,
     techStack: ["Website Audit", "Local SEO", "Google Business Profile", "Facebook", "WhatsApp", "AEO/GEO"],
     userActions: [
-      "Audited website, Google and Facebook visibility from live evidence",
-      "Identified missing WhatsApp and project enquiry paths",
-      "Prioritized Google Business Profile and local SEO fixes",
-      "Planned project pages for stronger search and AI visibility",
-      "Prepared a branded audit report with clear next steps",
+      "Delivered an evidence-based audit and 90-day plan, then implemented live WhatsApp and site-visit enquiry paths across six project cards with standardised Chashara spelling and no published prices",
+      "Implemented SEO/AEO/GEO metadata, structured data, FAQ content, internal linking, robots.txt, sitemap.xml, llms.txt, security and cache rules",
+      "Published three live keyword hub pages for ready flats, ongoing projects and flats in Chashara, Narayanganj, and requested indexing in Search Console",
+      "Verified Search Console with a successful sitemap and indexed HDL page; cleaned a duplicate Google Business Profile and secured manager access to two verified profiles, with corporate-profile video verification still pending",
+      "Verified Facebook Page access and published four HDL job circulars; full Facebook rebuild remains in progress",
     ],
     images: [
       {
         url: "/images/p-2.jpg",
       },
     ],
-    date: new Date("2026-12-02"),
+    date: new Date("2026-12-03"),
   },
   {
     id: "work-freelancers-dashboard",
@@ -393,7 +393,7 @@ export const fallbackWorksConnection: WorksConnectionData = {
     {
       node: {
         id: "work-holy-dwelling-audit",
-        title: "Holy Dwelling Limited Website Audit",
+        title: "Holy Dwelling Limited — Website, SEO & Enquiry Path",
         images: fallbackSingleWorks[1].images,
         workTabs: [
           { tab: "All" },

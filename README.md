@@ -29,6 +29,7 @@ Mohammed Mohsin is the founder of Mohsin Momentum, a website design and local SE
 - Help local service businesses get more calls and bookings with fast websites and local SEO.
 - Build WhatsApp-first enquiry paths and free website audit offers.
 - Improve Google, Maps and AI-search visibility with technical SEO, AEO and GEO.
+- Delivered Holy Dwelling Limited proof work: audit and 90-day plan, live WhatsApp/site-visit enquiry path, SEO/AEO/GEO implementation, three keyword hub pages, Search Console and Google Business Profile cleanup, and Facebook job-circular publishing.
 
 **Software & Technical Executive**  
 **Shahida Obayed Group (SOG)** | March 2025 - Present
@@ -39,11 +40,13 @@ Mohammed Mohsin is the founder of Mohsin Momentum, a website design and local SE
 - Collaborated with team members using GitHub and Jira.
 - Supported technical operations and digital workflow management.
 - Assisted in troubleshooting and system maintenance tasks.
+- Supported Holy Dwelling Limited website, Google profile and Facebook digital work.
 
 ## Projects
 
 | Project | Description | Technologies | GitHub |
 | --- | --- | --- | --- |
+| Holy Dwelling Limited — Website, SEO & Enquiry Path | Audit and 90-day plan followed by live WhatsApp/site-visit enquiries, SEO/AEO/GEO, three keyword hub pages, Search Console/Google Business Profile cleanup and Facebook publishing support. Corporate Google profile video verification is pending; no results or testimonials are claimed. | Local SEO, Technical SEO, AEO/GEO, Schema, WhatsApp | https://sog-bd.com/hdl/ |
 | Freelancers Dashboard | Responsive dashboard application for freelancers to manage projects and workflows efficiently. | Next.js, TypeScript, Tailwind CSS | https://github.com/MohammedMohsin404/Freelancers-Dashboard |
 | AI Resume Analyzer | AI-based web application that analyzes resumes and provides smart improvement suggestions. | React.js, TypeScript, Tailwind CSS | https://github.com/MohammedMohsin404/AI-Resume-Analyzer |
 

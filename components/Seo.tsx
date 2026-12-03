@@ -3,7 +3,7 @@ import Head from "next/head"
 const siteUrl = "https://mohammed-mohsin.vercel.app"
 const title = "Mohammed Mohsin | Founder, Mohsin Momentum — Web Developer & SEO Specialist"
 const description =
-  "Mohammed Mohsin is the founder of Mohsin Momentum, based in Bangladesh and working remotely worldwide. He builds fast websites and local SEO that help local service businesses get more calls and bookings."
+  "Mohammed Mohsin is the founder of Mohsin Momentum, based in Bangladesh and working remotely worldwide. He builds fast websites and local SEO, including Holy Dwelling Limited website, SEO/AEO/GEO and WhatsApp enquiry-path work."
 
 const structuredData = {
   "@context": "https://schema.org",
