@@ -326,6 +326,29 @@ export const fallbackSingleWorks: SingleWorkData[] = [
     date: new Date("2026-12-03"),
   },
   {
+    id: "work-startedge",
+    title: "Startedge — Agency Website from Figma, with SEO Foundations",
+    description:
+      "Client project: digital agency website built from the client's Figma design with Next.js, TypeScript and Tailwind CSS, with SEO/AEO/GEO foundations, dedicated service, pricing and blog pages, sitemap and llms.txt.",
+    workUrl: "https://startedge-agency.vercel.app",
+    githubUrl: "",
+    clientName: "Startedge (client project)",
+    ownerName: personalInfo.fullName,
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Technical SEO", "AEO/GEO", "Figma to Code"],
+    userActions: [
+      "Built the agency website from the client's Figma design, page by page",
+      "Added dedicated service, pricing and blog pages beyond the original design",
+      "Implemented SEO/AEO/GEO foundations: metadata, structured data, sitemap.xml and llms.txt",
+      "Deployed and verified the live site on Vercel",
+    ],
+    images: [
+      {
+        url: "/images/pic4.png",
+      },
+    ],
+    date: new Date("2026-12-12"),
+  },
+  {
     id: "work-freelancers-dashboard",
     title: "Freelancers Dashboard",
     description:
@@ -405,9 +428,23 @@ export const fallbackWorksConnection: WorksConnectionData = {
     },
     {
       node: {
+        id: "work-startedge",
+        title: "Startedge — Agency Website from Figma, with SEO Foundations",
+        images: fallbackSingleWorks[2].images,
+        workTabs: [
+          { tab: "All" },
+          { tab: "Websites" },
+          { tab: "SEO" },
+          { tab: "AEO/GEO" },
+          { tab: "Development" },
+        ],
+      },
+    },
+    {
+      node: {
         id: "work-freelancers-dashboard",
         title: "Freelancers Dashboard",
-        images: fallbackSingleWorks[2].images,
+        images: fallbackSingleWorks[3].images,
         workTabs: [
           { tab: "All" },
           { tab: "Websites" },
@@ -419,7 +456,7 @@ export const fallbackWorksConnection: WorksConnectionData = {
       node: {
         id: "work-ai-resume-analyzer",
         title: "AI Resume Analyzer",
-        images: fallbackSingleWorks[3].images,
+        images: fallbackSingleWorks[4].images,
         workTabs: [
           { tab: "All" },
           { tab: "Websites" },
