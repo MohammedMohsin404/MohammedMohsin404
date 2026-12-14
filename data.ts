@@ -296,7 +296,7 @@ export const fallbackSingleWorks: SingleWorkData[] = [
     ],
     images: [
       {
-        url: "/images/work-ai-resume-analyzer.svg",
+        url: "/images/work-mohsin-momentum.svg",
       },
     ],
     date: new Date("2026-12-02"),
@@ -320,7 +320,7 @@ export const fallbackSingleWorks: SingleWorkData[] = [
     ],
     images: [
       {
-        url: "/images/p-2.jpg",
+        url: "/images/work-holy-dwelling.svg",
       },
     ],
     date: new Date("2026-12-03"),
@@ -343,7 +343,7 @@ export const fallbackSingleWorks: SingleWorkData[] = [
     ],
     images: [
       {
-        url: "/images/pic4.png",
+        url: "/images/work-startedge.svg",
       },
     ],
     date: new Date("2026-12-12"),
@@ -367,7 +367,7 @@ export const fallbackSingleWorks: SingleWorkData[] = [
     ],
     images: [
       {
-        url: "/images/avocado.jpg",
+        url: "/images/work-freelancers-dashboard.svg",
       },
     ],
     date: new Date("2025-01-01"),
@@ -391,7 +391,7 @@ export const fallbackSingleWorks: SingleWorkData[] = [
     ],
     images: [
       {
-        url: "/images/pic4.png",
+        url: "/images/work-ai-resume-analyzer.svg",
       },
     ],
     date: new Date("2025-01-01"),
