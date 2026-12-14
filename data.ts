@@ -296,7 +296,7 @@ export const fallbackSingleWorks: SingleWorkData[] = [
     ],
     images: [
       {
-        url: "/images/pic4.png",
+        url: "/images/work-ai-resume-analyzer.svg",
       },
     ],
     date: new Date("2026-12-02"),
