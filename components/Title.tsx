@@ -14,7 +14,7 @@ interface TabsQuery {
 
 export default function Title({ name, currentMenu }: Props) {
   const { data: menus } = useQuery<TabsQuery>(workOperations.Queries.getTabs, {
-    skip: !hasGraphqlConfig,
+    skip: true, // portfolio content is maintained in data.ts
   })
   const workTabs = menus?.workTabs?.length ? menus.workTabs : fallbackWorkTabs
 

@@ -1,9 +1,9 @@
 import Head from "next/head"
 
 const siteUrl = "https://mohammed-mohsin.vercel.app"
-const title = "Mohammed Mohsin | Founder, Mohsin Momentum — Web Developer & SEO Specialist"
+const title = "Mohammed Mohsin | Digital Operations, Website & SEO — Founder, Mohsin Momentum"
 const description =
-  "Mohammed Mohsin is the founder of Mohsin Momentum, based in Bangladesh and working remotely worldwide. He builds fast websites and local SEO, including Holy Dwelling Limited website, SEO/AEO/GEO and WhatsApp enquiry-path work."
+  "Mohammed Mohsin is an all-in-one digital professional in Narayanganj/Dhaka, Bangladesh: Digital Operations & Web Executive at Shahida Obayed Group and founder of Mohsin Momentum, combining website management, local and technical SEO, AEO/GEO and digital operations."
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -35,9 +35,9 @@ const structuredData = {
       alternateName: "Mohammed Mafiz Mohsin",
       url: `${siteUrl}/`,
       image: "https://avatars.githubusercontent.com/u/212501288?v=4",
-      jobTitle: "Founder, Mohsin Momentum; Web Developer & SEO Specialist",
+      jobTitle: "Digital Operations & Web Executive, Shahida Obayed Group; Founder, Mohsin Momentum",
       description,
-      email: "mohsinmomentum@gmail.com",
+      email: "mohammedmohsin0725@gmail.com",
       telephone: "+8801540118127",
       address: {
         "@type": "PostalAddress",
@@ -51,6 +51,8 @@ const structuredData = {
         "https://www.linkedin.com/company/mohsinmomentum",
       ],
       knowsAbout: [
+        "Digital operations",
+        "Website management",
         "Website design",
         "Web development",
         "Local SEO",
@@ -70,7 +72,7 @@ const structuredData = {
       "@id": "https://mohsin-momentum.vercel.app/#organization",
       name: "Mohsin Momentum",
       url: "https://mohsin-momentum.vercel.app/",
-      email: "mohsinmomentum@gmail.com",
+      email: "mohammedmohsin0725@gmail.com",
       telephone: "+8801540118127",
       founder: { "@id": `${siteUrl}/#person` },
       sameAs: ["https://www.linkedin.com/company/mohsinmomentum"],
@@ -85,7 +87,7 @@ export default function Seo() {
       <meta name="description" content={description} />
       <meta
         name="keywords"
-        content="Mohammed Mohsin, Mohammed Mafiz Mohsin, Mohsin Momentum founder, web developer Bangladesh, SEO specialist Bangladesh, local SEO, technical SEO, AEO, GEO, AI search visibility"
+        content="Mohammed Mohsin, Mohammed Mafiz Mohsin, digital operations Bangladesh, website manager, SEO specialist Bangladesh, local SEO, technical SEO, AEO, GEO, Mohsin Momentum founder"
       />
       <meta name="author" content="Mohammed Mohsin" />
       <meta

@@ -17,7 +17,7 @@ interface SkillQuery {
 export default function Skills() {
   const { data, error } = useQuery<SkillQuery>(
     resumeOperations.Queries.getSkills,
-    { skip: !hasGraphqlConfig }
+    { skip: true } // portfolio content is maintained in data.ts
   )
 
   if (error) console.log(error)

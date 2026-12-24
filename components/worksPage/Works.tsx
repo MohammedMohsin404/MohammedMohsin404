@@ -28,7 +28,7 @@ export default function Works() {
     fetchMore,
   } = useQuery<WorksQuery, WorksVariables>(workOperations.Queries.getWorks, {
     variables: { first: 6 },
-    skip: !hasGraphqlConfig,
+    skip: true, // portfolio content is maintained in data.ts
   })
 
   const filteredWorks = useMemo(() => {
@@ -42,7 +42,7 @@ export default function Works() {
     console.log(worksError.toString())
   }
 
-  if (hasGraphqlConfig && worksData === undefined && !worksError) {
+  if (false && worksData === undefined && !worksError) {
     return <WorksSkeleton />
   }
 

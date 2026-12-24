@@ -16,7 +16,7 @@ interface ExperienceQuery {
 export default function MyResume() {
   const { data, error } = useQuery<ExperienceQuery>(
     resumeOperations.Queries.getExperience,
-    { skip: !hasGraphqlConfig }
+    { skip: true } // portfolio content is maintained in data.ts
   )
 
   const resumes = data?.resumes?.length ? data.resumes : resumeData

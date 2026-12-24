@@ -31,25 +31,25 @@ import {
 export const personalInfo: PersonalInfo = {
   fullName: "Mohammed Mohsin",
   headline:
-    "Founder, Mohsin Momentum | Web Developer & SEO Specialist",
+    "Digital Operations & Web Executive | Founder, Mohsin Momentum",
   roles: [
+    "Digital Operations & Web Executive",
     "Founder, Mohsin Momentum",
-    "Web Developer and SEO Specialist",
-    "Website Design and Local SEO",
-    "Technical SEO and AI Search Visibility",
+    "Website + SEO + Digital Operations",
+    "Local SEO & AI Search Visibility",
   ],
-  email: "mohsinmomentum@gmail.com",
+  email: "mohammedmohsin0725@gmail.com",
   phone: "+880 1540-118127",
-  address: "Bangladesh · Remote worldwide",
+  address: "Narayanganj / Dhaka, Bangladesh · Remote worldwide",
   residence: "Bangladesh",
-  availability: "Remote · Worldwide",
+  availability: "Dhaka on-site · Remote worldwide",
   githubUrl: "https://github.com/MohammedMohsin404",
   linkedInUrl: "https://www.linkedin.com/in/mohammed-mohsin404/",
   portfolioUrl: "https://mohammed-mohsin.vercel.app",
   cvUrl: "/files/Mohammed_Mafiz_Mohsin.pdf",
   avatarUrl: "https://avatars.githubusercontent.com/u/212501288?v=4",
   summary:
-    "Mohammed Mohsin is the founder of Mohsin Momentum, a website design and local SEO service for local service businesses. Based in Bangladesh and working remotely worldwide, he builds fast, mobile-first websites and improves Google, Maps and AI-search visibility with technical SEO, AEO and GEO. His work focuses on clear trust signals, tap-to-call and WhatsApp enquiry paths that help businesses get more calls and bookings.",
+    "Mohammed Mohsin is an all-in-one digital professional based in Narayanganj/Dhaka, Bangladesh, combining website management, SEO and digital operations. He works as Digital Operations & Web Executive at Shahida Obayed Group, maintaining sog-bd.com, deshihaat.com and narayanganjvoice.com, and is the founder of Mohsin Momentum, a website design and local SEO service for local service businesses. His work covers fast, mobile-first websites, Google Business Profile and Maps visibility, technical SEO, AEO/GEO, content and enquiry paths such as tap-to-call and WhatsApp.",
 }
 
 export const menus: MenuData[] = [
@@ -124,14 +124,14 @@ export const services: ServiceData[] = [
     title: "Technical SEO & Performance",
     Icon: SiCloudflare,
     description:
-      "Technical SEO, schema markup, indexing, sitemaps, Core Web Vitals and performance fixes that help search engines crawl, understand and rank your website more effectively.",
+      "Technical SEO, schema markup, indexing, sitemaps, Core Web Vitals, performance fixes and AEO/GEO content that help search engines and AI tools crawl, understand and surface your website.",
   },
   {
     id: 4,
-    title: "AEO & GEO / AI Search",
+    title: "Digital Operations & Content",
     Icon: SiShopify,
     description:
-      "Answer-focused content, entity clarity, structured data and llms.txt guidance that helps AI search tools understand who you are, what you do and who you help.",
+      "Day-to-day website and digital operations: content updates, Google Business Profile and Search Console care, social page publishing, enquiry-path checks and user support across web systems.",
   },
 ]
 
@@ -182,15 +182,15 @@ export const resumeData: ExperienceData[] = [
     id: "exp-sog",
     badge: "March 2025 - Present",
     desc:
-      "Software & Technical Executive at Shahida Obayed Group, supporting responsive web applications, internal systems, APIs, databases and technical operations. Also support Holy Dwelling Limited digital work across its website enquiry path, SEO/AEO/GEO, Google profiles and Facebook Page, alongside frontend/backend functionality, performance improvements, GitHub and Jira collaboration, and system maintenance.",
+      "Digital Operations & Web Executive at Shahida Obayed Group, maintaining and improving sog-bd.com, deshihaat.com and narayanganjvoice.com — website content and functionality, SEO/AEO/GEO, Google Business Profile and Search Console, Facebook publishing and digital user support. Also support Holy Dwelling Limited digital work across its website enquiry path, Google profiles and Facebook Page, with GitHub and Jira collaboration.",
     experience: true,
-    subTitle: "Software & Technical Executive",
+    subTitle: "Digital Operations & Web Executive",
     title: "Shahida Obayed Group (SOG)",
     logo: { url: "/images/freelancer.png" },
   },
   {
     id: "edu-bsc",
-    badge: "2025",
+    badge: "2022 - 2026",
     desc: "Bachelor of Science in Computer Science and Engineering.",
     experience: false,
     subTitle: "BSc in CSE",
@@ -199,7 +199,7 @@ export const resumeData: ExperienceData[] = [
   },
   {
     id: "edu-diploma",
-    badge: "2021",
+    badge: "2017 - 2021",
     desc: "Diploma in Engineering in Computer Technology.",
     experience: false,
     subTitle: "Diploma in Engineering",
@@ -220,6 +220,7 @@ export const skillsData: SkillData[] = [
       "Next.js, React.js & TypeScript",
       "WordPress & WooCommerce",
       "Core Web Vitals & Performance",
+      "Digital Operations & Content Management",
       "Git, GitHub & Vercel Deployment",
     ],
     backEnd: [
@@ -229,6 +230,7 @@ export const skillsData: SkillData[] = [
       { id: "be-aeo-geo", field: "AEO & GEO" },
       { id: "be-search-console", field: "Search Console" },
       { id: "be-analytics", field: "GA4 Analytics" },
+      { id: "be-digital-ops", field: "Digital Operations" },
     ],
     frontEnd: [
       { id: "fe-nextjs", field: "Next.js" },
@@ -349,6 +351,54 @@ export const fallbackSingleWorks: SingleWorkData[] = [
     date: new Date("2026-12-12"),
   },
   {
+    id: "work-doctor-tracker",
+    title: "Care Guide BD — Doctor Tracker (Take-home Project)",
+    description:
+      "Take-home project built for Care Guide BD: a doctor and patient tracking web app with an admin dashboard, statistics and charts, doctor search and filters, and patient management.",
+    workUrl: "https://doctor-tracker-frontend-virid.vercel.app",
+    githubUrl: "https://github.com/MohammedMohsin404/doctor-tracker-frontend",
+    clientName: "Care Guide BD (take-home project)",
+    ownerName: personalInfo.fullName,
+    techStack: ["Next.js", "TypeScript", "Tailwind CSS", "Express", "MongoDB", "JWT Auth"],
+    userActions: [
+      "Built the frontend with Next.js and Tailwind CSS and the backend API with Express and MongoDB",
+      "Added protected admin access with JWT authentication and user approval",
+      "Built dashboard statistics and charts, doctor list/detail with search, filters and server pagination",
+      "Added patient create, edit and delete flows with seeded demo data",
+      "Deployed the frontend and backend on Vercel and verified the live app",
+    ],
+    images: [
+      {
+        url: "/images/work-doctor-tracker.svg",
+      },
+    ],
+    date: new Date("2026-12-16"),
+  },
+  {
+    id: "work-20-takar-billboard",
+    title: "20 Takar Billboard — Live Billboard & Occasion Cards",
+    description:
+      "Fun side project: a live online billboard anyone can take over, plus birthday, sorry and proposal occasion cards with shareable images, built Narayanganj-first with Bangla and English support.",
+    workUrl: "https://20-takar-billboard.vercel.app",
+    githubUrl: "",
+    clientName: "Personal side project",
+    ownerName: personalInfo.fullName,
+    techStack: ["Next.js", "TypeScript", "Vercel", "SEO", "Bangla UI", "Payments Flow"],
+    userActions: [
+      "Built the live billboard stage with takeover, dethrone challenge, reign timer and ticker",
+      "Added occasion-card templates with a sponsor slot on every downloaded or shared image",
+      "Implemented manual bKash payment with transaction-ID approval and duplicate checks",
+      "Added admin edit, hide and delete controls that update the public site immediately",
+      "Set up SEO basics: sitemap, robots, llms.txt, FAQ structured data and Search Console",
+    ],
+    images: [
+      {
+        url: "/images/work-20-takar-billboard.svg",
+      },
+    ],
+    date: new Date("2026-12-21"),
+  },
+  {
     id: "work-freelancers-dashboard",
     title: "Freelancers Dashboard",
     description:
@@ -442,9 +492,34 @@ export const fallbackWorksConnection: WorksConnectionData = {
     },
     {
       node: {
+        id: "work-doctor-tracker",
+        title: "Care Guide BD — Doctor Tracker (Take-home Project)",
+        images: fallbackSingleWorks[3].images,
+        workTabs: [
+          { tab: "All" },
+          { tab: "Websites" },
+          { tab: "Development" },
+        ],
+      },
+    },
+    {
+      node: {
+        id: "work-20-takar-billboard",
+        title: "20 Takar Billboard — Live Billboard & Occasion Cards",
+        images: fallbackSingleWorks[4].images,
+        workTabs: [
+          { tab: "All" },
+          { tab: "Websites" },
+          { tab: "SEO" },
+          { tab: "Development" },
+        ],
+      },
+    },
+    {
+      node: {
         id: "work-freelancers-dashboard",
         title: "Freelancers Dashboard",
-        images: fallbackSingleWorks[3].images,
+        images: fallbackSingleWorks[5].images,
         workTabs: [
           { tab: "All" },
           { tab: "Websites" },
@@ -456,7 +531,7 @@ export const fallbackWorksConnection: WorksConnectionData = {
       node: {
         id: "work-ai-resume-analyzer",
         title: "AI Resume Analyzer",
-        images: fallbackSingleWorks[4].images,
+        images: fallbackSingleWorks[6].images,
         workTabs: [
           { tab: "All" },
           { tab: "Websites" },

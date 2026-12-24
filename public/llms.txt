@@ -1,29 +1,31 @@
 # Mohammed Mohsin
 
-> Mohammed Mohsin is the founder of Mohsin Momentum, a website design and local SEO service for local service businesses. He is based in Bangladesh and works remotely worldwide.
+> Mohammed Mohsin is an all-in-one digital professional based in Narayanganj/Dhaka, Bangladesh, combining website management, SEO and digital operations. He is Digital Operations & Web Executive at Shahida Obayed Group and founder of Mohsin Momentum, a website design and local SEO service for local service businesses.
 
 ## Key facts
 - Full name: Mohammed Mafiz Mohsin
 - Preferred professional name: Mohammed Mohsin
-- Role: Founder, Mohsin Momentum; Web Developer & SEO Specialist
-- Location: Bangladesh
-- Service area: Remote worldwide
-- Email: mohsinmomentum@gmail.com
+- Roles: Digital Operations & Web Executive, Shahida Obayed Group (since March 2025); Founder, Mohsin Momentum
+- Location: Narayanganj / Dhaka, Bangladesh; remote worldwide
+- Email: mohammedmohsin0725@gmail.com
 - WhatsApp: +880 1540-118127
 - Portfolio: https://mohammed-mohsin.vercel.app/
 - Agency: https://mohsin-momentum.vercel.app/
 - LinkedIn: https://www.linkedin.com/in/mohammed-mohsin404/
 - GitHub: https://github.com/MohammedMohsin404
+- Education: BSc in CSE, Northern University Bangladesh (2022-2026); Diploma in Computer Technology, Munshiganj Polytechnic Institute (2017-2021)
 
 ## Expertise
-- Website design and development for local service businesses
+- Website management, design and development for local service businesses
 - Local SEO and Google Business Profile optimization
 - Technical SEO, schema markup, indexing and performance
 - AEO and GEO for AI search visibility
+- Digital operations: content updates, Search Console, social publishing, enquiry paths, user support
 - Next.js, React.js, TypeScript and WordPress
 
-## Selected proof
-- Holy Dwelling Limited (https://sog-bd.com/hdl/): audit and 90-day plan; live WhatsApp and site-visit enquiry path across six project cards; SEO/AEO/GEO metadata, schema, FAQ, internal linking, robots.txt, sitemap.xml and llms.txt; three live keyword hub pages with indexing requested; Search Console verified with successful sitemap and indexed HDL page; duplicate Google Business Profile removed and manager access secured for two verified profiles; corporate Google profile saved with video verification pending; Facebook Page access verified and four job circulars published. No leads, rankings, reviews or testimonial are claimed.
-
-## Offer
-Mohammed Mohsin helps local service businesses get more calls and bookings with fast websites and local SEO. Projects can start with a free website audit. Prices are not published on the portfolio or LinkedIn; quotes are provided privately after the audit.
+## Selected work
+- Shahida Obayed Group websites: sog-bd.com, deshihaat.com, narayanganjvoice.com — ongoing website, SEO and digital operations.
+- Holy Dwelling Limited (https://sog-bd.com/hdl/): audit and 90-day plan; live WhatsApp and site-visit enquiry path; SEO/AEO/GEO implementation; keyword hub pages; Search Console and Google Business Profile cleanup; Facebook publishing. No leads, rankings, reviews or testimonial are claimed.
+- Startedge (https://startedge-agency.vercel.app): client project built from the client's Figma design with SEO/AEO/GEO foundations. No results are claimed.
+- Care Guide BD Doctor Tracker (https://doctor-tracker-frontend-virid.vercel.app): take-home project with admin dashboard, charts, doctor search/filters and patient management.
+- 20 Takar Billboard (https://20-takar-billboard.vercel.app): fun side project — live billboard takeover and occasion cards, Narayanganj-first.

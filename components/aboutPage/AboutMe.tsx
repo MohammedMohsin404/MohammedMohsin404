@@ -14,7 +14,7 @@ interface GetUserBio {
 export default function AboutMe() {
   const { loading, error, data } = useQuery<GetUserBio>(
     profileOperations.Queries.getBio,
-    { skip: !hasGraphqlConfig }
+    { skip: true } // portfolio content is maintained in data.ts
   )
 
   if (error) {
