@@ -1,9 +1,9 @@
 import Head from "next/head"
 
 const siteUrl = "https://mohammed-mohsin.vercel.app"
-const title = "Mohammed Mohsin | Digital Operations, Website & SEO — Founder, Mohsin Momentum"
+const title = "Mohammed Mohsin | Website, SEO & Digital Operations Executive"
 const description =
-  "Mohammed Mohsin is an all-in-one digital professional in Narayanganj/Dhaka, Bangladesh: Digital Operations & Web Executive at Shahida Obayed Group and founder of Mohsin Momentum, combining website management, local and technical SEO, AEO/GEO and digital operations."
+  "Mohammed Mohsin is a Website, SEO & Digital Operations Executive in Narayanganj/Dhaka, Bangladesh, working at Shahida Obayed Group and founder of Mohsin Momentum, covering website management, local and technical SEO, AEO/GEO and digital operations."
 
 const structuredData = {
   "@context": "https://schema.org",
@@ -35,7 +35,7 @@ const structuredData = {
       alternateName: "Mohammed Mafiz Mohsin",
       url: `${siteUrl}/`,
       image: "https://avatars.githubusercontent.com/u/212501288?v=4",
-      jobTitle: "Digital Operations & Web Executive, Shahida Obayed Group; Founder, Mohsin Momentum",
+      jobTitle: "Website, SEO & Digital Operations Executive; Founder, Mohsin Momentum",
       description,
       email: "mohammedmohsin0725@gmail.com",
       telephone: "+8801540118127",

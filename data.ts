@@ -31,11 +31,10 @@ import {
 export const personalInfo: PersonalInfo = {
   fullName: "Mohammed Mohsin",
   headline:
-    "Digital Operations & Web Executive | Founder, Mohsin Momentum",
+    "Website, SEO & Digital Operations Executive | Founder, Mohsin Momentum",
   roles: [
-    "Digital Operations & Web Executive",
+    "Website, SEO & Digital Operations Executive",
     "Founder, Mohsin Momentum",
-    "Website + SEO + Digital Operations",
     "Local SEO & AI Search Visibility",
   ],
   email: "mohammedmohsin0725@gmail.com",
@@ -49,7 +48,7 @@ export const personalInfo: PersonalInfo = {
   cvUrl: "/files/Mohammed_Mafiz_Mohsin.pdf",
   avatarUrl: "https://avatars.githubusercontent.com/u/212501288?v=4",
   summary:
-    "Mohammed Mohsin is an all-in-one digital professional based in Narayanganj/Dhaka, Bangladesh, combining website management, SEO and digital operations. He works as Digital Operations & Web Executive at Shahida Obayed Group, maintaining sog-bd.com, deshihaat.com and narayanganjvoice.com, and is the founder of Mohsin Momentum, a website design and local SEO service for local service businesses. His work covers fast, mobile-first websites, Google Business Profile and Maps visibility, technical SEO, AEO/GEO, content and enquiry paths such as tap-to-call and WhatsApp.",
+    "Mohammed Mohsin is a Website, SEO & Digital Operations Executive based in Narayanganj/Dhaka, Bangladesh. He works as Digital Operations & Web Executive at Shahida Obayed Group, maintaining sog-bd.com, deshihaat.com and narayanganjvoice.com, and is the founder of Mohsin Momentum, a website design and local SEO service for local service businesses. His work covers fast, mobile-first websites, Google Business Profile and Maps visibility, technical SEO, AEO/GEO, content and enquiry paths such as tap-to-call and WhatsApp.",
 }
 
 export const menus: MenuData[] = [
